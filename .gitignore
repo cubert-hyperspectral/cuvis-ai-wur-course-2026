@@ -186,7 +186,7 @@ cython_debug/
 *.pth
 .context/
 .cuvis-ai-env.json
-.gitnexus/
+.codegraph/
 .gstack/
 .ipynb_checkpoints/
 .superpowers/
